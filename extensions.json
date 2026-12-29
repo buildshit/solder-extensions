@@ -188,22 +188,22 @@
       "license": "MIT",
       "repository": "https://github.com/BakeSheep/EmberProbe-MCU-Flash-Debug",
       "fork": "https://github.com/buildshit/EmberProbe-MCU-Flash-Debug",
-      "version": "0.9.6",
-      "published": "2026-12-19",
-      "tag": "v0.9.6",
-      "commit": "e1be70b68c9eaa482d5f42da84b796770421f8b0",
+      "version": "0.9.8",
+      "published": "2026-12-27",
+      "tag": "v0.9.8",
+      "commit": "9c85481d83747cff643e87e22d54019e77d00d7e",
       "files": {
         "win32-x64": {
-          "url": "https://open-vsx.org/api/BakeSheep/emberprobe/win32-x64/0.9.6/file/BakeSheep.emberprobe-0.9.6@win32-x64.vsix",
-          "sha256": "15cde3ad515c4470a731c0a25c21e91f3cba2e6fa4fe8907fd6504d330fb6d2f"
+          "url": "https://open-vsx.org/api/BakeSheep/emberprobe/win32-x64/0.9.8/file/BakeSheep.emberprobe-0.9.8@win32-x64.vsix",
+          "sha256": "ca8772b080a91e951800f671b71fdaa6f5bac307da86169e1e9240306dc8b351"
         },
         "linux-x64": {
-          "url": "https://open-vsx.org/api/BakeSheep/emberprobe/linux-x64/0.9.6/file/BakeSheep.emberprobe-0.9.6@linux-x64.vsix",
-          "sha256": "b1a432478bf8d5f9bd943b72569f664530f0410840e6a9b008bd2eb4eaab0373"
+          "url": "https://open-vsx.org/api/BakeSheep/emberprobe/linux-x64/0.9.8/file/BakeSheep.emberprobe-0.9.8@linux-x64.vsix",
+          "sha256": "8bf3c7e6939dd701ffdaa54454c5c740d0ab38fbe3ab7734d1ae15f74efaeb7a"
         },
         "darwin-arm64": {
-          "url": "https://open-vsx.org/api/BakeSheep/emberprobe/darwin-arm64/0.9.6/file/BakeSheep.emberprobe-0.9.6@darwin-arm64.vsix",
-          "sha256": "4d292c8804a4d9e4d5a7440932020f4005664a33fcb342f0a7808dee8f751ac1"
+          "url": "https://open-vsx.org/api/BakeSheep/emberprobe/darwin-arm64/0.9.8/file/BakeSheep.emberprobe-0.9.8@darwin-arm64.vsix",
+          "sha256": "aa76fc78390488b2009e72d223fd702d699d50e2f4b4c29b0a1d6beb17d88e4c"
         }
       }
     },
