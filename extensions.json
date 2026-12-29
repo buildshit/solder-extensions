@@ -1,0 +1,247 @@
+{
+  "extensions": [
+    {
+      "id": "pioarduino.pioarduino-ide",
+      "name": "pioarduino (PlatformIO)",
+      "author": "pioarduino",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/pioarduino/pioarduino-vscode-ide",
+      "fork": "https://github.com/buildshit/pioarduino-vscode-ide",
+      "version": "1.4.14",
+      "published": "2026-12-22",
+      "tag": null,
+      "commit": null,
+      "files": {
+        "universal": {
+          "url": "https://open-vsx.org/api/pioarduino/pioarduino-ide/1.4.14/file/pioarduino.pioarduino-ide-1.4.14.vsix",
+          "sha256": "cf6f1e63201b64bb51d3c0502f74ddf84be8a33949ddc1cd44259dc68cb18d8a"
+        }
+      },
+      "note": "The newest public source on 28 December 2026 was version 1.4.11 (commit 631c36a). The file itself is readable JavaScript and is kept here."
+    },
+    {
+      "id": "llvm-vs-code-extensions.vscode-clangd",
+      "name": "clangd",
+      "author": "LLVM",
+      "license": "MIT",
+      "repository": "https://github.com/clangd/vscode-clangd",
+      "fork": "https://github.com/buildshit/vscode-clangd",
+      "version": "0.6.0",
+      "published": "2026-05-21",
+      "tag": "0.6.0",
+      "commit": "7e66fe386d0bb6a06cd5d03ff5704219ac7593ba",
+      "files": {
+        "universal": {
+          "url": "https://open-vsx.org/api/llvm-vs-code-extensions/vscode-clangd/0.6.0/file/llvm-vs-code-extensions.vscode-clangd-0.6.0.vsix",
+          "sha256": "32030694fa6c0ef438f4e4219f84677cd32f603c7faa4c71a283efc1f5b51751"
+        }
+      }
+    },
+    {
+      "id": "eclipse-cdt.serial-monitor",
+      "name": "Serial Monitor",
+      "author": "Eclipse CDT Cloud",
+      "license": "EPL-2.0",
+      "repository": "https://github.com/eclipse-cdt-cloud/vscode-serial-monitor",
+      "fork": "https://github.com/buildshit/vscode-serial-monitor",
+      "version": "2.0.0",
+      "published": "2025-08-14",
+      "tag": "v2.0.0",
+      "commit": "8f82d63481ca0c7ab544c10fdf0f49203aa977e9",
+      "files": {
+        "universal": {
+          "url": "https://open-vsx.org/api/eclipse-cdt/serial-monitor/2.0.0/file/eclipse-cdt.serial-monitor-2.0.0.vsix",
+          "sha256": "0b26136745de936eabff44c13267450928cba3f6e7048acae04bd7d8bb72056e"
+        }
+      }
+    },
+    {
+      "id": "espressif.esp-idf-extension",
+      "name": "ESP-IDF",
+      "author": "Espressif Systems",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/espressif/vscode-esp-idf-extension",
+      "fork": "https://github.com/buildshit/vscode-esp-idf-extension",
+      "version": "2.3.0",
+      "published": "2026-09-23",
+      "tag": "v2.3.0",
+      "commit": "a63f1831e203d14e1e3227e87e84312900f726cb",
+      "files": {
+        "universal": {
+          "url": "https://open-vsx.org/api/espressif/esp-idf-extension/2.3.0/file/espressif.esp-idf-extension-2.3.0.vsix",
+          "sha256": "c0211a71124ae6b91ab88acd08abb53cecd571f724b6219c57a0c3b2e9280d0c"
+        }
+      }
+    },
+    {
+      "id": "ms-vscode.cmake-tools",
+      "name": "CMake Tools",
+      "author": "Microsoft",
+      "license": "MIT",
+      "repository": "https://github.com/microsoft/vscode-cmake-tools",
+      "fork": "https://github.com/buildshit/vscode-cmake-tools",
+      "version": "1.25.10",
+      "published": "2026-11-11",
+      "tag": "v1.25.10",
+      "commit": "9351f21dae25ac9bc4d697ad50036b4eccaf80cd",
+      "files": {
+        "universal": {
+          "url": "https://open-vsx.org/api/ms-vscode/cmake-tools/1.25.10/file/ms-vscode.cmake-tools-1.25.10.vsix",
+          "sha256": "047d252153bfb8e21b42f1da2d057e2c9d4d15696abf5f192697211b80edcee0"
+        }
+      }
+    },
+    {
+      "id": "mcu-debug.debug-tracker-vscode",
+      "name": "Debug Tracker",
+      "author": "mcu-debug",
+      "license": "MIT",
+      "repository": "https://github.com/mcu-debug/debug-tracker-vscode",
+      "fork": "https://github.com/buildshit/debug-tracker-vscode",
+      "version": "0.0.15",
+      "published": "2023-03-21",
+      "tag": "v0.0.15",
+      "commit": "7a9a06a737d2537dd1be33399af174ba5b247311",
+      "files": {
+        "universal": {
+          "url": "https://open-vsx.org/api/mcu-debug/debug-tracker-vscode/0.0.15/file/mcu-debug.debug-tracker-vscode-0.0.15.vsix",
+          "sha256": "0bf99ffb60dc82d8d2e5f27a64dde7b54fc292236902edaaefccdbb1675bfd3e"
+        }
+      }
+    },
+    {
+      "id": "mcu-debug.peripheral-viewer",
+      "name": "Peripheral Viewer",
+      "author": "mcu-debug",
+      "license": "MIT",
+      "repository": "https://github.com/mcu-debug/peripheral-viewer",
+      "fork": "https://github.com/buildshit/peripheral-viewer",
+      "version": "1.6.5",
+      "published": "2026-10-15",
+      "tag": "v1.6.5",
+      "commit": "b6109b291f98957db0232bdd7ea1f7cbaaa095ee",
+      "files": {
+        "universal": {
+          "url": "https://open-vsx.org/api/mcu-debug/peripheral-viewer/1.6.5/file/mcu-debug.peripheral-viewer-1.6.5.vsix",
+          "sha256": "552b152466ea1156c7d18f316efa8ce311cd745ae5e43d7b21d033d616f186f6"
+        }
+      }
+    },
+    {
+      "id": "mcu-debug.memory-view",
+      "name": "Memory View",
+      "author": "mcu-debug",
+      "license": "MIT",
+      "repository": "https://github.com/mcu-debug/memview",
+      "fork": "https://github.com/buildshit/memview",
+      "version": "0.0.29",
+      "published": "2026-01-30",
+      "tag": "v0.0.29",
+      "commit": "f7bc26dd6e47aa02aeef7c38d3889cfbfebba46a",
+      "files": {
+        "universal": {
+          "url": "https://open-vsx.org/api/mcu-debug/memory-view/0.0.29/file/mcu-debug.memory-view-0.0.29.vsix",
+          "sha256": "3a874aa4f88481f56edc83fd8116525f8e589c00f0f57f6bb16a6304a11932bd"
+        }
+      }
+    },
+    {
+      "id": "mcu-debug.rtos-views",
+      "name": "RTOS Views",
+      "author": "mcu-debug",
+      "license": "MIT",
+      "repository": "https://github.com/mcu-debug/rtos-views",
+      "fork": "https://github.com/buildshit/rtos-views",
+      "version": "0.0.18",
+      "published": "2026-10-20",
+      "tag": "v0.0.18",
+      "commit": "374ee0e0ef4db96d87dc11077e40b66d4d7f3a22",
+      "files": {
+        "universal": {
+          "url": "https://open-vsx.org/api/mcu-debug/rtos-views/0.0.18/file/mcu-debug.rtos-views-0.0.18.vsix",
+          "sha256": "1f7ba752c4dad5b58898ae9bd077a9876d88a23384966553174755a2747151e7"
+        }
+      }
+    },
+    {
+      "id": "marus25.cortex-debug",
+      "name": "Cortex-Debug",
+      "author": "marus25",
+      "license": "MIT",
+      "repository": "https://github.com/Marus/cortex-debug",
+      "fork": "https://github.com/buildshit/cortex-debug",
+      "version": "1.13.0-pre6",
+      "published": "2025-07-02",
+      "tag": "v1.13.0-pre6",
+      "commit": "0074bab85fabbcabc508c734abe16873376ac70a",
+      "files": {
+        "universal": {
+          "url": "https://open-vsx.org/api/marus25/cortex-debug/1.13.0-pre6/file/marus25.cortex-debug-1.13.0-pre6.vsix",
+          "sha256": "9ebe724733ec9e90ee084cf42792dbf4d7dbe338a90e27cd0c686c1c7145ce86"
+        }
+      }
+    },
+    {
+      "id": "BakeSheep.emberprobe",
+      "name": "EmberProbe",
+      "author": "BakeSheep",
+      "license": "MIT",
+      "repository": "https://github.com/BakeSheep/EmberProbe-MCU-Flash-Debug",
+      "fork": "https://github.com/buildshit/EmberProbe-MCU-Flash-Debug",
+      "version": "0.9.6",
+      "published": "2026-12-19",
+      "tag": "v0.9.6",
+      "commit": "e1be70b68c9eaa482d5f42da84b796770421f8b0",
+      "files": {
+        "win32-x64": {
+          "url": "https://open-vsx.org/api/BakeSheep/emberprobe/win32-x64/0.9.6/file/BakeSheep.emberprobe-0.9.6@win32-x64.vsix",
+          "sha256": "15cde3ad515c4470a731c0a25c21e91f3cba2e6fa4fe8907fd6504d330fb6d2f"
+        },
+        "linux-x64": {
+          "url": "https://open-vsx.org/api/BakeSheep/emberprobe/linux-x64/0.9.6/file/BakeSheep.emberprobe-0.9.6@linux-x64.vsix",
+          "sha256": "b1a432478bf8d5f9bd943b72569f664530f0410840e6a9b008bd2eb4eaab0373"
+        },
+        "darwin-arm64": {
+          "url": "https://open-vsx.org/api/BakeSheep/emberprobe/darwin-arm64/0.9.6/file/BakeSheep.emberprobe-0.9.6@darwin-arm64.vsix",
+          "sha256": "4d292c8804a4d9e4d5a7440932020f4005664a33fcb342f0a7808dee8f751ac1"
+        }
+      }
+    },
+    {
+      "id": "ZixuanWang.linkerscript",
+      "name": "Linker script support",
+      "author": "Zixuan Wang",
+      "license": "MIT",
+      "repository": "https://github.com/TheNetAdmin/vscode-linkerscript",
+      "fork": "https://github.com/buildshit/vscode-linkerscript",
+      "version": "1.0.4",
+      "published": "2023-12-11",
+      "tag": "v1.0.4",
+      "commit": "ccf01e092f4eabd99c1a734596b70e048382162a",
+      "files": {
+        "universal": {
+          "url": "https://open-vsx.org/api/ZixuanWang/linkerscript/1.0.4/file/ZixuanWang.linkerscript-1.0.4.vsix",
+          "sha256": "3d71dd89859b0ed1c180351473441e5d8540d0f62a0eb930b6c925b9424257d4"
+        }
+      }
+    },
+    {
+      "id": "oaslananka.kicadstudiokit",
+      "name": "KiCad Studio Kit",
+      "author": "oaslananka",
+      "license": "GPL-3.0-only",
+      "repository": "https://github.com/oaslananka/kicad-studio-kit",
+      "fork": "https://github.com/buildshit/kicad-studio-kit",
+      "version": "2.7.25",
+      "published": "2026-12-23",
+      "tag": "vscode-extension-v2.7.25",
+      "commit": "ce486227e6fa77e61e158b14598765e48e31b14a",
+      "files": {
+        "universal": {
+          "url": "https://open-vsx.org/api/oaslananka/kicadstudiokit/2.7.25/file/oaslananka.kicadstudiokit-2.7.25.vsix",
+          "sha256": "f70271e58f47d5444cf0a49125fd0590997a28aaf7aaa9b9f0e6f767e6ae6165"
+        }
+      }
+    }
+  ]
+}
